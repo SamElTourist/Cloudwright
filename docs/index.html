@@ -101,7 +101,7 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
 @media(max-width:560px){.pics{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .battle-clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px}.battle-clips article{display:flex;flex-direction:column;gap:10px;min-width:0}.battle-clips video{margin-top:auto}</style>
-<script>document.documentElement.classList.add("js")</script>
+<script>document.documentElement.classList.add("js");addEventListener("error",()=>document.documentElement.classList.remove("js"))</script>
 </head>
 <body>
 <nav class="bar" aria-label="Sections" inert><div class="in"><a href="#top"><img src="images/icon.png" width="32" height="32" alt="">Cloudwright</a><a href="#compare">Before and after</a><a href="#film">Video</a><a href="#weather">Weather</a><a href="#how">How it works</a><a href="#pictures">Pictures</a><a href="https://discord.gg/2GwdJdXGnj">Discord</a><a href="#install">Install</a></div></nav>
@@ -203,7 +203,7 @@ all('.ab').forEach(f=>{
   new IntersectionObserver((l,o)=>{if(!l[0].isIntersecting)return;o.disconnect();const from=performance.now();
     requestAnimationFrame(function go(now){if(used)return;const t=Math.min(Math.max(now-from,0)/1600,1),v=92-(92-rest)*(1-(1-t)**3);set(v);r.value=v;if(t<1)requestAnimationFrame(go)})},{threshold:.5}).observe(f)});
 // The bar comes once the first picture is gone, and marks where one is.
-const bar=document.querySelector('.bar'),links=all('.bar a:not(:first-child)'),parts=links.map(a=>document.querySelector(a.hash));
+const bar=document.querySelector('.bar'),links=all('.bar a[href^="#"]:not(:first-child)'),parts=links.map(a=>document.querySelector(a.hash));
 const place=()=>{const on=scrollY>innerHeight*.7;bar.classList.toggle('on',on);bar.inert=!on;let k=-1,top=-1e9;parts.forEach((p,i)=>{const y=p.getBoundingClientRect().top;if(y<innerHeight*.4&&y>top){top=y;k=i}});links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
 for(const what of['scroll','resize','load'])addEventListener(what,()=>{place();show()},{passive:true});place();show();
 // The pictures, large.
