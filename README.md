@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="../../releases"><img alt="Download the beta" src="https://img.shields.io/badge/download-beta-e8833a?style=for-the-badge"></a>
+  <a href="https://discord.gg/2GwdJdXGnj"><img alt="Join the Discord" src="https://img.shields.io/badge/discord-join-5865f2?style=for-the-badge&logo=discord&logoColor=white"></a>
   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-5b6b7f?style=for-the-badge">
   <a href="LICENSE"><img alt="All rights reserved" src="https://img.shields.io/badge/license-all_rights_reserved-5b6b7f?style=for-the-badge"></a>
 </p>
@@ -20,7 +21,8 @@ gravity, volcanism, star), and draws it in the game while you play.
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#what-it-adds">What it adds</a> &nbsp;·&nbsp;
   <a href="#good-to-know">Good to know</a> &nbsp;·&nbsp;
-  <a href="docs/beta/README.md">Beta guide</a>
+  <a href="docs/beta/README.md">Beta guide</a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/2GwdJdXGnj">Discord</a>
 </p>
 
 ### Field footage
