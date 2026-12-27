@@ -1,0 +1,37 @@
+name: Something looks wrong
+description: A glitch in the weather, a crash, or an install that went wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you see, and what did you expect?
+      placeholder: On foot, a dark shape stayed on the screen after the fog cleared.
+    validations: { required: true }
+  - type: textarea
+    id: files
+    attributes:
+      label: Screenshot and capture
+      description: While you see it, press **Game > Capture weather issue** in Cloudwright (within ten seconds). Drag that file and a screenshot in here. The file holds the system, the planet, your weather settings and frame timings.
+  - type: input
+    id: version
+    attributes:
+      label: Cloudwright version
+      description: In the bottom left corner of the app.
+      placeholder: 0.2.3-beta.40
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you?
+      options: [In the ship, In the buggy, On foot, From orbit, A menu or map, Installing or updating]
+    validations: { required: true }
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card and resolution
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods or overlays for Elite
+      placeholder: ReShade, EDHM, none
