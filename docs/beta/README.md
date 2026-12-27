@@ -1,4 +1,4 @@
-# Cloudwright 0.2.3-beta.44
+# Cloudwright 0.2.3-beta.45
 
 Cloudwright reads your Elite Dangerous journals and draws weather around the planet you are visiting. This Windows x64 beta targets Elite Dangerous Odyssey.
 
@@ -13,6 +13,7 @@ Cloudwright reads your Elite Dangerous journals and draws weather around the pla
 
 Each has a switch under **Game > Test effects** unless it says otherwise. Switch one on at a time.
 
+- **New in beta.45: a darker window** in the orange of a ship's cockpit. The weather is the same as in beta.44.
 - **New in beta.44: a licence of its own.** Free to use, all rights reserved. The weather is the same as in beta.43. 3DMigoto now lies in a folder beside `Cloudwright.exe`; keep the two together. The program has an icon.
 - **New in beta.43: reflections.** Rocks, walls, ships, clouds, stars, the aurora and lightning stand in puddles while you have them in view, with ripples that follow the wind.
 - **New in beta.43: five kinds of tornado.** A winding rope, a cone, a pipe, a wide wedge, and one with small whirls in its foot. Each comes down, grows, thins out and tears. Some bring rain, a slim second one or lightning inside.
