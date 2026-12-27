@@ -100,7 +100,7 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
 @media(max-width:820px){.w,.w.r{grid-template-columns:minmax(0,1fr)}.w.r img{order:0}.w img{min-height:0;aspect-ratio:16/10}.w>div,.w.r>div{padding:34px 20px 46px}.put{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.pics{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+.battle-clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px}.battle-clips article{display:flex;flex-direction:column;gap:10px;min-width:0}.battle-clips video{margin-top:auto}</style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -130,6 +130,7 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
   <h2 id="film-title">See it move</h2>
   <video controls playsinline preload="none" width="1280" height="720" poster="images/video-poster.jpg"><source src="video/cloudwright.mp4" type="video/mp4">Your browser can't play this video. <a href="video/cloudwright.mp4">Download it</a>.</video>
   <p class="small">55 seconds, with sound and flashes of lightning. Most of it was recorded in the game with Cloudwright running. The end shows test pictures of this version.</p>
+  <p>These three clips contain flashes.</p><div class="battle-clips"><article id="orbital-battle"><h3 id="orbital-battle-title">A battle in orbit</h3><p>Warships trade fire above the aurora. Enable A battle in orbit under Night sky in Settings. It starts off and is easiest to see at night.</p><video controls playsinline preload="none" aria-labelledby="orbital-battle-title" width="1280" height="720" poster="images/orbital-battle.jpg"><source src="video/orbital-battle.mp4" type="video/mp4"><a href="video/orbital-battle.mp4">Download clip</a></video></article><article id="ground-fight"><h3 id="ground-fight-title">Under fire</h3><p>Soldiers cross a settlement in sleet as lasers cut through the dusk.</p><video controls playsinline preload="none" aria-labelledby="ground-fight-title" width="1280" height="720" poster="images/ground-fight.jpg"><source src="video/ground-fight.mp4" type="video/mp4"><a href="video/ground-fight.mp4">Download clip</a></video></article><article id="mustafar"><h3 id="mustafar-title">“Mustafar”</h3><p>From the cockpit, glowing rivers trace the dark crust beneath a smoke-red sky.</p><video controls playsinline preload="none" aria-labelledby="mustafar-title" width="1280" height="720" poster="images/mustafar.jpg"><source src="video/mustafar.mp4" type="video/mp4"><a href="video/mustafar.mp4">Download clip</a></video></article></div>
 </div></section>
 <div id="weather">
 <section class="w r" style="--g:#6b3413;--t:#fff0df"><img src="images/sandstorm-front.jpg" width="1600" height="900" alt="A ship flying low towards a wall of dust"><div><h2>Storms you see coming</h2><p>A sandstorm crosses the land as a wall of dust. Fly round it, go over it, or let it swallow you. Dust devils and tornadoes turn up on the right worlds.</p></div></section>

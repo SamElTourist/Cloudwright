@@ -1,5 +1,7 @@
 # Beta known issues
 
+- Elite Dangerous can crash while closing with Cloudwright installed.
+
 - **Gas giants and the surface scanner view** have no weather yet.
 - **Clouds from about 65 km up** can show pale, see-through patches on the way down.
 - **Picture quality Full** is heavy under thick cloud. Balanced can show a little grain on thin cloud.

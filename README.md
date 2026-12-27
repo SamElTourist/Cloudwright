@@ -23,6 +23,22 @@ gravity, volcanism, star), and draws it in the game while you play.
   <a href="docs/beta/README.md">Beta guide</a>
 </p>
 
+### Field footage
+
+These three clips contain flashes.
+
+[![A battle in orbit](docs/images/orbital-battle.jpg)](https://sameltourist.github.io/Cloudwright/#orbital-battle)
+
+**[A battle in orbit](https://sameltourist.github.io/Cloudwright/#orbital-battle)** · Warships trade fire above the aurora. Enable A battle in orbit under Night sky in Settings. It starts off and is easiest to see at night.
+
+[![Under fire](docs/images/ground-fight.jpg)](https://sameltourist.github.io/Cloudwright/#ground-fight)
+
+**[Under fire](https://sameltourist.github.io/Cloudwright/#ground-fight)** · Soldiers cross a settlement in sleet as lasers cut through the dusk.
+
+[![“Mustafar”](docs/images/mustafar.jpg)](https://sameltourist.github.io/Cloudwright/#mustafar)
+
+**[“Mustafar”](https://sameltourist.github.io/Cloudwright/#mustafar)** · From the cockpit, glowing rivers trace the dark crust beneath a smoke-red sky.
+
 <table>
   <tr>
     <td width="50%" align="center"><img src="docs/images/aurora-canopy.jpg" alt="Aurora curtains seen through the canopy"><br>Aurora over the night side</td>
