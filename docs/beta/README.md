@@ -1,8 +1,12 @@
-# Cloudwright 0.2.3-beta.45
+# Cloudwright 0.2.3-beta.62
 
 Cloudwright reads your Elite Dangerous journals and draws weather around the planet you are visiting. This Windows x64 beta targets Elite Dangerous Odyssey.
 
+**Standalone edition.** Install this edition if you use Cloudwright by itself. For ED-UP, EDHM and the tested VR configuration use the separate beta.61 compatibility release. Native DX12 is not supported.
+
 ## Install or update
+
+For the VR, ED-UP and EDHM edition see [EDHM setup](EDHM-COMPATIBILITY.md) and [ED-UP setup](ED-UP-COMPATIBILITY.md). Download the [compatibility beta](https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.61-edup-edhm.1).
 
 1. Extract the whole ZIP into its own folder and keep the `3DMigoto` folder beside `Cloudwright.exe`. Close Elite Dangerous and any running copy of Cloudwright.
 2. Run `Cloudwright.exe`, open **Game**, and check the game folder. It should contain `EliteDangerous64.exe`. Select **Install** or **Update**.
@@ -13,12 +17,14 @@ Cloudwright reads your Elite Dangerous journals and draws weather around the pla
 
 Each has a switch under **Game > Test effects** unless it says otherwise. Switch one on at a time.
 
+- **Fixed in beta.47:** precipitation no longer draws over the upper-left part of the scene when Performance or Auto lowers the weather resolution.
+- **New in beta.46: Go through every effect takes its time.** Each effect stays for 10 to 35 seconds. Sandstorms, dust devils, tornadoes and fire whirls could be over before they had come; now they come in time.
 - **New in beta.45: a darker window** in the orange of a ship's cockpit. The weather is the same as in beta.44.
 - **New in beta.44: a licence of its own.** Free to use, all rights reserved. The weather is the same as in beta.43. 3DMigoto now lies in a folder beside `Cloudwright.exe`; keep the two together. The program has an icon.
 - **New in beta.43: reflections.** Rocks, walls, ships, clouds, stars, the aurora and lightning stand in puddles while you have them in view, with ripples that follow the wind.
 - **New in beta.43: five kinds of tornado.** A winding rope, a cone, a pipe, a wide wedge, and one with small whirls in its foot. Each comes down, grows, thins out and tears. Some bring rain, a slim second one or lightning inside.
 - **New in beta.43: drops on the canopy and helmet** in uneven patches and shapes. They meet, turn, rest and split.
-- **New in beta.42: Go through every effect,** on the **Game** page under **Frame rate**. It shows every test effect by itself for some seconds and lists what each costs. It takes about ten minutes, on a planet with air.
+- **New in beta.42: Go through every effect,** on the **Game** page under **Frame rate**. It shows every test effect by itself for 10 to 35 seconds and lists what each costs. Look round during storms, tornadoes and eruptions. It takes about twenty minutes, on a planet with air.
 - **New in beta.41: Picture quality,** on the **Game** page. **Full** and **Balanced** draw all weather at the full size of the picture, **Performance** at half of it, as up to now. **Auto**, the start value, begins as Performance and gets finer while your frame rate stays above the goal you set (45). Full can take about three times as long to draw as Performance.
 - **Faster in beta.41:** aurora, rain, snow, lava, ash, mist and far lightning at the same quality.
 - **Mended in beta.41:** far clouds were cut into level slices, the end of a sandstorm looked cut off flat, clouds near you could be missing above their own shadows, and a tornado that had drawn up left a dark slab in the clouds. Far clouds have slightly other outlines now, at every quality.

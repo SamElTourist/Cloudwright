@@ -25,3 +25,5 @@
 - **A battle in orbit** is best at night; by high day the ships are faint outlines.
 - **Performance.** Volumetric lighting and god rays add GPU work. **Game > Measure the frame rate** tells what each kind of weather costs where you are. If it is too much, switch off the dearest, or try the thin cloud mode.
 - **Game updates.** Elite shader hashes can change. The first visit to a new scene can export missing shaders. Restarting the game loads newly prepared replacement shaders.
+
+- **Compatibility.** This standalone edition has no ED-UP or EDHM integration. Use the beta.61 compatibility edition for the tested VR setup. Standalone beta.62 requires independent in-game validation.

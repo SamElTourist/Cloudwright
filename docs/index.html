@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cloudwright: weather for Elite Dangerous</title>
-<meta name="description" content="A free mod that gives the planets of Elite Dangerous: Odyssey clouds, rain, sandstorms, lava and auroras.">
+<meta name="description" content="A free weather mod for Elite Dangerous: Odyssey, with clouds, storms, auroras and a DX11 VR, ED-UP and EDHM compatibility edition.">
 <meta property="og:title" content="Cloudwright">
-<meta property="og:description" content="Clouds, rain, sandstorms, lava and auroras for the planets of Elite Dangerous: Odyssey.">
+<meta property="og:description" content="Clouds, rain, sandstorms, lava and auroras for Elite Dangerous: Odyssey. Now with a VR, ED-UP and EDHM compatibility edition.">
 <meta property="og:image" content="https://sameltourist.github.io/Cloudwright/images/social.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1b0d06">
@@ -25,7 +25,7 @@ p{margin:0;max-width:60ch}
 a{color:inherit}
 img{display:block;width:100%;height:auto}
 .in{width:min(1240px,100% - 40px);margin-inline:auto}
-.hero{position:relative;min-height:min(100svh,1000px);display:grid;background:#1b0d06 url(images/sandstorm-settlement.jpg) 38% 30%/cover}
+.hero{position:relative;min-height:min(100svh,1000px);display:grid;grid-template-columns:minmax(0,1fr);background:#1b0d06 url(images/sandstorm-settlement.jpg) 38% 30%/cover}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#1b0d0655,#1b0d0600 22%,#1b0d0600 42%,#1b0d06e6 88%,#1b0d06)}
 .hero .in{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:space-between;padding-block:22px 48px}
 nav{display:flex;flex-wrap:wrap;gap:4px clamp(14px,2vw,26px);font-weight:600}
@@ -100,21 +100,83 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
 @media(max-width:820px){.w,.w.r{grid-template-columns:minmax(0,1fr)}.w.r img{order:0}.w img{min-height:0;aspect-ratio:16/10}.w>div,.w.r>div{padding:34px 20px 46px}.put{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.pics{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.battle-clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px}.battle-clips article{display:flex;flex-direction:column;gap:10px;min-width:0}.battle-clips video{margin-top:auto}</style>
+.battle-clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px}.battle-clips article{display:flex;flex-direction:column;gap:10px;min-width:0}.battle-clips video{margin-top:auto}
+/* Current editions and VR */
+.compat{background:#22150f;border-bottom:1px solid #f8eadb20}
+.compat .in{display:grid;gap:28px}
+.compat-intro{display:grid;gap:10px}
+.editions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.edition{display:flex;flex-direction:column;align-items:flex-start;gap:13px;padding:clamp(22px,3vw,38px);border:1px solid #f8eadb2b;background:#1b0d06;border-radius:8px}
+.edition.vr{border-color:#bd9bd080;background:#241727}
+.edition .label{font-size:13px;color:#ffb668;text-transform:uppercase;font-weight:600;letter-spacing:.08em}
+.edition.vr .label{color:#e0c1f2}
+.edition h3{font-size:clamp(22px,3vw,32px);line-height:1.2;margin:0;font-weight:600}
+.edition p{max-width:48ch}
+.edition .b{margin-top:auto}
+.edition .small{opacity:.92}
+.vr-preview{margin:0;display:grid;gap:10px}
+.vr-preview video{width:100%;display:block;aspect-ratio:40/21;height:auto;background:#09070b;border-radius:6px}
+.eye-labels{display:grid;grid-template-columns:1fr 1fr;gap:1px;color:#e4d4ed;font-size:14px;text-align:center;background:#241727;border-radius:4px}
+.eye-labels span{padding:5px}
+.vr-proof{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px;align-items:center}
+.vr-proof>div{display:grid;gap:12px}
+.vr-proof h3{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:0}
+.compat .note{border-top:1px solid #f8eadb25;padding-top:20px;max-width:100%}
+.compat a:not(.b){text-underline-offset:3px}
+@media(max-width:1100px){.bar .in a[href="#film"],.bar .in a[href="#pictures"]{display:none}}
+@media(max-width:820px){.editions,.vr-proof{grid-template-columns:minmax(0,1fr)}}
+</style>
 <script>document.documentElement.classList.add("js");addEventListener("error",()=>document.documentElement.classList.remove("js"))</script>
 </head>
 <body>
-<nav class="bar" aria-label="Sections" inert><div class="in"><a href="#top"><img src="images/icon.png" width="32" height="32" alt="">Cloudwright</a><a href="#compare">Before and after</a><a href="#film">Video</a><a href="#weather">Weather</a><a href="#how">How it works</a><a href="#pictures">Pictures</a><a href="https://discord.gg/2GwdJdXGnj">Discord</a><a href="#install">Install</a></div></nav>
+<nav class="bar" aria-label="Sections" inert><div class="in"><a href="#top"><img src="images/icon.png" width="32" height="32" alt="">Cloudwright</a><a href="#compatibility">Compatibility</a><a href="#compare">Before and after</a><a href="#film">Video</a><a href="#weather">Weather</a><a href="#how">How it works</a><a href="#pictures">Pictures</a><a href="https://discord.gg/2GwdJdXGnj">Discord</a><a href="#install">Install</a></div></nav>
 <header class="hero" id="top"><div class="in">
-  <nav aria-label="Page"><a href="#compare">Before and after</a><a href="#film">Video</a><a href="#weather">Weather</a><a href="#how">How it works</a><a href="#install">Install</a><a href="https://github.com/SamElTourist/Cloudwright">GitHub</a><a href="https://discord.gg/2GwdJdXGnj">Discord</a></nav>
+  <nav aria-label="Page"><a href="#compatibility">Compatibility</a><a href="#compare">Before and after</a><a href="#film">Video</a><a href="#weather">Weather</a><a href="#how">How it works</a><a href="#install">Install</a><a href="https://github.com/SamElTourist/Cloudwright">GitHub</a><a href="https://discord.gg/2GwdJdXGnj">Discord</a></nav>
   <div class="say">
     <h1>Cloudwright</h1>
     <p>Clouds, storms, rain, lava and auroras for the planets you land on in Elite Dangerous.</p>
-    <div class="go"><a class="b" href="https://github.com/SamElTourist/Cloudwright/releases">Download the beta</a><a class="b q" href="#compare">See the difference</a><a class="b q" href="https://discord.gg/2GwdJdXGnj">Join the Discord</a></div>
-    <p class="small">Free, for Windows and Elite Dangerous: Odyssey.</p>
+    <div class="go"><a class="b" href="#compatibility">Choose your edition</a><a class="b q" href="#compare">See the difference</a><a class="b q" href="https://discord.gg/2GwdJdXGnj">Join the Discord</a></div>
+    <p class="small">Free for Windows and Elite Dangerous: Odyssey. A VR, ED-UP and EDHM edition is now available.</p>
   </div>
 </div></header>
 <main>
+
+<section class="sec compat" id="compatibility" aria-labelledby="compat-title"><div class="in">
+  <div class="compat-intro">
+    <h2 id="compat-title">Play your way</h2>
+    <p>Two editions, the same planetary weather. Choose the one that matches your setup.</p>
+  </div>
+  <div class="editions">
+    <article class="edition">
+      <span class="label">Latest · Beta.62</span>
+      <h3>Cloudwright Standalone</h3>
+      <p>For players using Cloudwright on its own. Includes the latest weather fixes, effects and audio, with a separate loader and installer.</p>
+      <p class="small">Windows · Elite Dangerous: Odyssey · DirectX 11</p>
+      <a class="b" href="https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.62">Download Standalone</a>
+    </article>
+    <article class="edition vr">
+      <span class="label">VR compatibility · Beta.61</span>
+      <h3>VR + ED-UP + EDHM</h3>
+      <p>Weather in both eyes, an independently rendered scene for each view and your customized EDHM cockpit. Tested in-game by the developer with all three mods running together.</p>
+      <p class="small">ED-UP 0.25.2 (DX11) · EDHM Odyssey v23.00 · VR</p>
+      <a class="b" href="https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.61-edup-edhm.1">Download Compatibility</a>
+    </article>
+  </div>
+  <div class="vr-proof">
+    <figure class="vr-preview">
+      <video controls playsinline preload="none" poster="images/vr-poster.jpg" aria-label="Side-by-side stereo footage from a VR compatibility test"><source src="video/vr-flight.mp4" type="video/mp4">Your browser can't play this video. <a href="video/vr-flight.mp4">Download the clip</a>.</video>
+      <div class="eye-labels" aria-hidden="true"><span>Left eye</span><span>Right eye</span></div>
+      <figcaption class="small">12 seconds of actual beta.61 gameplay in VR, showing snowfall and the cockpit in both eyes. Silent clip.</figcaption>
+    </figure>
+    <div>
+      <h3>Weather in both eyes</h3>
+      <p>Snow and canopy effects track the view as you look around. The compatibility update fixes the mismatched eye rendering and stretched cockpit seen in earlier betas.</p>
+      <p>Tested on Quest 2 via Virtual Desktop with ED-UP's DLAA enabled and EDHM running. Other headsets and upscalers may need further testing.</p>
+      <p class="small"><a href="https://github.com/SamElTourist/Cloudwright/blob/main/docs/beta/EDHM-COMPATIBILITY.md">EDHM setup guide</a> · <a href="https://github.com/SamElTourist/Cloudwright/blob/main/docs/beta/ED-UP-COMPATIBILITY.md">ED-UP setup guide</a></p>
+    </div>
+  </div>
+  <p class="note small"><b>Before installing:</b> EDHM and ED-UP are separate downloads. Start with EDHM, install Cloudwright Compatibility, then ED-UP. Select ED-UP's VR-capable installation for headset play. Native DX12 EDUP-next is not supported yet.</p>
+</div></section>
 <section class="sec" id="compare" aria-labelledby="compare-title"><div class="in">
   <h2 id="compare-title">Same seat, 13 seconds later</h2>
   <p style="margin:14px 0 28px">Drag the line. One planet, one cockpit, first without Cloudwright and then with it.</p>
@@ -166,12 +228,12 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
   <div>
     <h2>Install in three steps</h2>
     <ol>
-      <li>Download the ZIP and extract it into its own folder.</li>
+      <li>Choose the <a href="#compatibility">edition for your setup</a> and extract the whole ZIP into its own folder. Keep the 3DMigoto folder beside Cloudwright.exe.</li>
       <li>Close Elite, run <b>Cloudwright.exe</b>, open <b>Game</b> and press <b>Install</b>.</li>
       <li>Start Elite, leave Cloudwright running, and fly to a landable planet with an atmosphere that you have scanned.</li>
     </ol>
     <p style="margin-top:22px">Not sure where to go? <b>Find weather nearby</b> lists the worlds you have scanned that have weather. To see an effect straight away, use <b>Game &gt; Test effects</b>.</p>
-    <p style="margin-top:22px">To remove it, close Elite and press <b>Uninstall</b>.</p>
+    <p style="margin-top:22px">To remove a standalone installation, close Elite and press <b>Uninstall</b>. For a combined setup, follow the <a href="#compatibility">compatibility guides</a> first.</p>
     <div class="go" style="margin-top:26px"><a class="b" href="https://github.com/SamElTourist/Cloudwright/releases">Download the beta</a></div>
   </div>
   <img src="images/app-install.png" width="880" height="672" loading="lazy" alt="The Game page of the Cloudwright app, with the buttons Reinstall and Uninstall">
@@ -181,7 +243,7 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
   <ul>
     <li>This is a beta. The <a href="https://github.com/SamElTourist/Cloudwright/blob/main/docs/beta/KNOWN-ISSUES.md">known issues</a> list what doesn't work yet.</li>
     <li>Install puts a <b>d3d11.dll</b> (a changed 3DMigoto), its settings and the weather's shaders in the game folder. A d3d11.dll or d3dx.ini that was already there is kept, and Uninstall puts it back.</li>
-    <li>If another mod uses its own d3d11.dll, only one of the two can run: Cloudwright replaces it until you uninstall. Running it beside EDHM or ReShade has not been tested.</li>
+    <li>ED-UP and EDHM require the <a href="#compatibility">compatibility edition</a>. The standalone installer refuses those active mod chains to protect their files. ReShade and other graphics mods have not been validated. Native DX12 EDUP-next is not supported.</li>
     <li>Weather costs frame rate. Measured on an RTX 3050 at 1920 x 1080: from 46 to 40 frames a second at a settlement, and from 122 to 52 under clouds and an aurora. If that is too much, switch off <b>Volumetric clouds</b> first, then the sunbeams.</li>
     <li>An update of Elite can break effects until Cloudwright catches up.</li>
     <li>Gas giants have no weather yet.</li>
