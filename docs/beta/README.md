@@ -2,7 +2,7 @@
 
 Cloudwright reads your Elite Dangerous journals and draws weather around the planet you are visiting. This Windows x64 beta targets Elite Dangerous Odyssey.
 
-**Standalone edition.** Install this edition if you use Cloudwright by itself. For ED-UP, EDHM and the tested VR configuration use the separate beta.61 compatibility release. Native DX12 is not supported.
+**Standalone edition.** Install this edition if you use Cloudwright by itself. If you use ED-UP, EDHM or VR, I recommend the separate beta.61 compatibility release. Native DX12 is not supported.
 
 ## Install or update
 

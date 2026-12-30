@@ -1,5 +1,5 @@
 # Cloudwright + EDHM + ED-UP (DX11)
-DX11 compatibility beta. Verified against the supplied EDHM Odyssey v23.00 install files in an isolated game folder. EDHM, Cloudwright and ED-UP are separate downloads; EDHM and ED-UP are not bundled.
+The DX11 compatibility beta passed installation tests with EDHM Odyssey v23.00 in an isolated game folder. EDHM, Cloudwright and ED-UP are separate downloads; EDHM and ED-UP are not bundled.
 
 ## Installation order
 
@@ -17,7 +17,7 @@ Use EDHM UI to change themes, not to install, update, repair, disable, or uninst
 
 ## Limits
 
-The tested stock EDHM shader set has no replacement hashes that overlap Cloudwright's. Other modified shader packs may conflict; Cloudwright leaves foreign replacements untouched instead of overwriting them. The combined configuration loaded all 35 Cloudwright shader caches in a Direct3D test, and the EDHM theme notification caused one debounced config reload with weather parameters restored. Installer and rollback tests use isolated game folders. The project maintainer has tested the combined setup in VR with ED-UP and EDHM. Other upscaling modes, headsets and third-party themes have not all been validated. Native EDUP-next DX12 is not supported.
+The tested stock EDHM shader set has no replacement hashes that overlap Cloudwright's. Other modified shader packs may conflict; Cloudwright leaves foreign replacements untouched instead of overwriting them. The combined configuration loaded all 35 Cloudwright shader caches in a Direct3D test, and the EDHM theme notification caused one debounced config reload with weather parameters restored. Installer and rollback tests use isolated game folders. I tested Cloudwright, ED-UP and EDHM together in VR on a Quest 2 using Virtual Desktop and DLAA. I haven't tested every headset, upscaler or third-party theme. Native EDUP-next DX12 is not supported.
 
 EDHM: https://github.com/BlueMystical/EDHM_UI
 ED-UP: https://github.com/characterecho-sean/ed-unofficial-patch

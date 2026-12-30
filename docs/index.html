@@ -155,7 +155,7 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
     <article class="edition vr">
       <span class="label">VR compatibility · Beta.61</span>
       <h3>VR + ED-UP + EDHM</h3>
-      <p>Weather in both eyes, an independently rendered scene for each view and your customized EDHM cockpit. Tested in-game by the developer with all three mods running together.</p>
+      <p>I tested Cloudwright in VR with ED-UP and EDHM running together. You can keep your EDHM cockpit colours and see the weather in both eyes.</p>
       <p class="small">ED-UP 0.25.2 (DX11) · EDHM Odyssey v23.00 · VR</p>
       <a class="b" href="https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.61-edup-edhm.1">Download Compatibility</a>
     </article>
@@ -163,12 +163,12 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
   <div class="vr-proof">
     <figure class="vr-preview">
       <video controls playsinline preload="none" poster="images/vr-poster.jpg?v=3" aria-label="Single-eye widescreen footage from a VR compatibility test"><source src="video/vr-flight.mp4?v=3" type="video/mp4">Your browser can't play this video. <a href="video/vr-flight.mp4?v=3">Download the clip</a>.</video>
-      <figcaption class="small">Actual beta.61 VR gameplay during a thunderstorm, cropped to a single-eye widescreen view. Silent clip.</figcaption>
+      <figcaption class="small">I recorded this thunderstorm in VR on beta.61. The clip shows one eye in widescreen, with no sound.</figcaption>
     </figure>
     <div>
       <h3>Weather in both eyes</h3>
       <p>Snow and canopy effects track the view as you look around. The compatibility update fixes the mismatched eye rendering and stretched cockpit seen in earlier betas.</p>
-      <p>Tested on Quest 2 via Virtual Desktop with ED-UP's DLAA enabled and EDHM running. Other headsets and upscalers may need further testing.</p>
+      <p>I used a Quest 2 with Virtual Desktop and enabled DLAA in ED-UP. Your results may vary with other headsets or upscalers.</p>
       <p class="small"><a href="https://github.com/SamElTourist/Cloudwright/blob/main/docs/beta/EDHM-COMPATIBILITY.md">EDHM setup guide</a> · <a href="https://github.com/SamElTourist/Cloudwright/blob/main/docs/beta/ED-UP-COMPATIBILITY.md">ED-UP setup guide</a></p>
     </div>
   </div>
@@ -240,7 +240,7 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
   <ul>
     <li>This is a beta. The <a href="https://github.com/SamElTourist/Cloudwright/blob/main/docs/beta/KNOWN-ISSUES.md">known issues</a> list what doesn't work yet.</li>
     <li>Install puts a <b>d3d11.dll</b> (a changed 3DMigoto), its settings and the weather's shaders in the game folder. A d3d11.dll or d3dx.ini that was already there is kept, and Uninstall puts it back.</li>
-    <li>ED-UP and EDHM require the <a href="#compatibility">compatibility edition</a>. The standalone installer refuses those active mod chains to protect their files. ReShade and other graphics mods have not been validated. Native DX12 EDUP-next is not supported.</li>
+    <li>ED-UP and EDHM require the <a href="#compatibility">compatibility edition</a>. The standalone installer refuses those active mod chains to protect their files. I haven't tested ReShade or other graphics mods with this setup. Native DX12 EDUP-next is not supported.</li>
     <li>Weather costs frame rate. Measured on an RTX 3050 at 1920 x 1080: from 46 to 40 frames a second at a settlement, and from 122 to 52 under clouds and an aurora. If that is too much, switch off <b>Volumetric clouds</b> first, then the sunbeams.</li>
     <li>An update of Elite can break effects until Cloudwright catches up.</li>
     <li>Gas giants have no weather yet.</li>
