@@ -115,9 +115,7 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
 .edition .b{margin-top:auto}
 .edition .small{opacity:.92}
 .vr-preview{margin:0;display:grid;gap:10px}
-.vr-preview video{width:100%;display:block;aspect-ratio:40/21;height:auto;background:#09070b;border-radius:6px}
-.eye-labels{display:grid;grid-template-columns:1fr 1fr;gap:1px;color:#e4d4ed;font-size:14px;text-align:center;background:#241727;border-radius:4px}
-.eye-labels span{padding:5px}
+.vr-preview video{width:100%;display:block;aspect-ratio:16/9;height:auto;background:#09070b;border-radius:6px}
 .vr-proof{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px;align-items:center}
 .vr-proof>div{display:grid;gap:12px}
 .vr-proof h3{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:0}
@@ -164,9 +162,8 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
   </div>
   <div class="vr-proof">
     <figure class="vr-preview">
-      <video controls playsinline preload="none" poster="images/vr-poster.jpg" aria-label="Side-by-side stereo footage from a VR compatibility test"><source src="video/vr-flight.mp4" type="video/mp4">Your browser can't play this video. <a href="video/vr-flight.mp4">Download the clip</a>.</video>
-      <div class="eye-labels" aria-hidden="true"><span>Left eye</span><span>Right eye</span></div>
-      <figcaption class="small">12 seconds of actual beta.61 gameplay in VR, showing snowfall and the cockpit in both eyes. Silent clip.</figcaption>
+      <video controls playsinline preload="none" poster="images/vr-poster.jpg" aria-label="Single-eye widescreen footage from a VR compatibility test"><source src="video/vr-flight.mp4" type="video/mp4">Your browser can't play this video. <a href="video/vr-flight.mp4">Download the clip</a>.</video>
+      <figcaption class="small">12 seconds of actual beta.61 VR gameplay, cropped to a single-eye widescreen view. No audio.</figcaption>
     </figure>
     <div>
       <h3>Weather in both eyes</h3>
