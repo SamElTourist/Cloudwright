@@ -72,6 +72,10 @@ These three clips contain flashes.
     <td width="50%" align="center"><img src="docs/images/rain-dusk.jpg" alt="Rain falling through orange light over dark hills"><br>A shower in orange light</td>
     <td width="50%" align="center"><img src="docs/images/rain-under-ship.jpg" alt="Rain and drops on the visor beside a landed ship"><br>Rain beside the ship</td>
   </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/puddles-sky.jpg" alt="Rain at a settlement, with the clouds and a stack of containers mirrored in a puddle"><br>Puddles that mirror the sky</td>
+    <td width="50%" align="center"><img src="docs/images/puddles-ship.jpg" alt="A landed ship in the rain, its lights shining on the wet ground"><br>Wet ground under the ship</td>
+  </tr>
 </table>
 
 <p align="center"><sub>All pictures were taken in the game, with different versions of Cloudwright.</sub></p>
