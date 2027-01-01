@@ -1,12 +1,12 @@
-# Cloudwright 0.2.3-beta.62
+# Cloudwright 0.2.3-beta.67
 
 Cloudwright reads your Elite Dangerous journals and draws weather around the planet you are visiting. This Windows x64 beta targets Elite Dangerous Odyssey.
 
-**Standalone edition.** Install this edition if you use Cloudwright by itself. If you use ED-UP, EDHM or VR, I recommend the separate beta.61 compatibility release. Native DX12 is not supported.
+**Choose your edition.** Download [Desktop](https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.67-desktop) for a monitor or [VR](https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.67-vr) for a headset. Both support ED-UP and EDHM on DX11.
 
 ## Install or update
 
-For the VR, ED-UP and EDHM edition see [EDHM setup](EDHM-COMPATIBILITY.md) and [ED-UP setup](ED-UP-COMPATIBILITY.md). Download the [compatibility beta](https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.61-edup-edhm.1).
+For combined installations see [EDHM setup](EDHM-COMPATIBILITY.md) and [ED-UP setup](ED-UP-COMPATIBILITY.md).
 
 1. Extract the whole ZIP into its own folder and keep the `3DMigoto` folder beside `Cloudwright.exe`. Close Elite Dangerous and any running copy of Cloudwright.
 2. Run `Cloudwright.exe`, open **Game**, and check the game folder. It should contain `EliteDangerous64.exe`. Select **Install** or **Update**.
