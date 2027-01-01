@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cloudwright: weather for Elite Dangerous</title>
-<meta name="description" content="A free weather mod for Elite Dangerous: Odyssey, with clouds, storms, auroras and a DX11 VR, ED-UP and EDHM compatibility edition.">
+<meta name="description" content="A free weather mod for Elite Dangerous: Odyssey, with clouds, storms, auroras and Desktop and VR editions with ED-UP and EDHM support.">
 <meta property="og:title" content="Cloudwright">
-<meta property="og:description" content="Clouds, rain, sandstorms, lava and auroras for Elite Dangerous: Odyssey. Now with a VR, ED-UP and EDHM compatibility edition.">
+<meta property="og:description" content="Clouds, rain, sandstorms, lava and auroras for Elite Dangerous: Odyssey. Now with Desktop and VR editions with ED-UP and EDHM support.">
 <meta property="og:image" content="https://sameltourist.github.io/Cloudwright/images/banner.jpg">
 <meta property="og:image:alt" content="Cloudwright reflected beneath a lightning strike seen from the cockpit">
 <meta name="twitter:card" content="summary_large_image">
@@ -154,18 +154,18 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
   </div>
   <div class="editions">
     <article class="edition">
-      <span class="label">Latest · Beta.62</span>
-      <h3>Cloudwright Standalone</h3>
-      <p>For players using Cloudwright on its own. Includes the latest weather fixes, effects and audio, with a separate loader and installer.</p>
+      <span class="label">Desktop · Beta.67</span>
+      <h3>Cloudwright Desktop</h3>
+      <p>For flatscreen play, with puddle reflections and optional ED-UP and EDHM support.</p>
       <p class="small">Windows · Elite Dangerous: Odyssey · DirectX 11</p>
-      <a class="b" href="https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.62">Download Standalone</a>
+      <a class="b" href="https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.67-desktop">Download Desktop</a>
     </article>
     <article class="edition vr">
-      <span class="label">VR compatibility · Beta.61</span>
-      <h3>VR + ED-UP + EDHM</h3>
+      <span class="label">VR · Beta.67</span>
+      <h3>Cloudwright VR</h3>
       <p>I tested Cloudwright in VR with ED-UP and EDHM running together. You can keep your EDHM cockpit colours and see the weather in both eyes.</p>
       <p class="small">ED-UP 0.25.2 (DX11) · EDHM Odyssey v23.00 · VR</p>
-      <a class="b" href="https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.61-edup-edhm.1">Download Compatibility</a>
+      <a class="b" href="https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.67-vr">Download VR</a>
     </article>
   </div>
   <div class="vr-proof">
@@ -180,7 +180,7 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
       <p class="small"><a href="https://github.com/SamElTourist/Cloudwright/blob/main/docs/beta/EDHM-COMPATIBILITY.md">EDHM setup guide</a> · <a href="https://github.com/SamElTourist/Cloudwright/blob/main/docs/beta/ED-UP-COMPATIBILITY.md">ED-UP setup guide</a></p>
     </div>
   </div>
-  <p class="note small"><b>Before installing:</b> EDHM and ED-UP are separate downloads. Start with EDHM, install Cloudwright Compatibility, then ED-UP. Select ED-UP's VR-capable installation for headset play. Native DX12 EDUP-next is not supported yet.</p>
+  <p class="note small"><b>Before installing:</b> EDHM and ED-UP are separate downloads. Start with EDHM, install your edition of Cloudwright, then ED-UP. Select ED-UP's VR-capable installation for headset play. Native DX12 EDUP-next is not supported yet.</p>
 </div></section>
 <section class="sec" id="compare" aria-labelledby="compare-title"><div class="in">
   <h2 id="compare-title">Same seat, 13 seconds later</h2>
@@ -248,7 +248,7 @@ dialog button{min-width:48px;min-height:44px;padding:0 16px;border:0;border-radi
   <ul>
     <li>This is a beta. The <a href="https://github.com/SamElTourist/Cloudwright/blob/main/docs/beta/KNOWN-ISSUES.md">known issues</a> list what doesn't work yet.</li>
     <li>Install puts a <b>d3d11.dll</b> (a changed 3DMigoto), its settings and the weather's shaders in the game folder. A d3d11.dll or d3dx.ini that was already there is kept, and Uninstall puts it back.</li>
-    <li>ED-UP and EDHM require the <a href="#compatibility">compatibility edition</a>. The standalone installer refuses those active mod chains to protect their files. I haven't tested ReShade or other graphics mods with this setup. Native DX12 EDUP-next is not supported.</li>
+    <li>Both editions support ED-UP (DX11) and EDHM. I haven't tested ReShade or other graphics mods with this setup. Native DX12 EDUP-next is not supported.</li>
     <li>Weather costs frame rate. Measured on an RTX 3050 at 1920 x 1080: from 46 to 40 frames a second at a settlement, and from 122 to 52 under clouds and an aurora. If that is too much, switch off <b>Volumetric clouds</b> first, then the sunbeams.</li>
     <li>An update of Elite can break effects until Cloudwright catches up.</li>
     <li>Gas giants have no weather yet.</li>
