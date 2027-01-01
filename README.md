@@ -9,8 +9,6 @@
   <a href="LICENSE"><img alt="All rights reserved" src="https://img.shields.io/badge/license-all_rights_reserved-5b6b7f?style=for-the-badge"></a>
 </p>
 
-![A wall of dust, taller than the hills, rolls towards a settlement under a low sun](docs/images/sandstorm-settlement.jpg)
-
 <p align="center"><a href="docs/video/cloudwright.mp4"><img src="docs/images/video-poster.jpg" width="640" alt="Watch the video: rain on the visor beside a landed ship"></a><br><b><a href="docs/video/cloudwright.mp4">Watch the video</a></b> (55 seconds, flashes of lightning)</p>
 
 Cloudwright gives landable worlds clouds you can fly through, rain on the canopy, sandstorms, lava, and auroras over the night side.
