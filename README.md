@@ -25,7 +25,7 @@ gravity, volcanism, star), and draws it in the game while you play.
 
 ### VR and mod compatibility
 
-Choose [Beta.62 Standalone](https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.62) for Cloudwright on its own, or [Beta.61 Compatibility](https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.61-edup-edhm.1) for VR, ED-UP 0.25.2 (DX11) and EDHM Odyssey v23.00. I tested Cloudwright, ED-UP and EDHM together on a Quest 2 using Virtual Desktop and DLAA. Your results may vary with other headsets or upscalers. Native DX12 EDUP-next is unsupported.
+Choose [Beta.67 Desktop](https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.67-desktop) for flatscreen play or [Beta.67 VR](https://github.com/SamElTourist/Cloudwright/releases/tag/v0.2.3-beta.67-vr) for your headset. Both editions support optional ED-UP 0.25.2 (DX11) and EDHM Odyssey v23.00.
 
 [![Lightning seen through the cockpit canopy during my VR test](docs/images/vr-poster.jpg)](https://sameltourist.github.io/Cloudwright/#compatibility)
 
@@ -115,7 +115,7 @@ No weather where you are? **Find weather nearby** lists the worlds you have scan
 - This is a beta. Read the [known issues](docs/beta/KNOWN-ISSUES.md) first.
 - Weather costs frame rate. Measured on an RTX 3050 at 1920 x 1080: from 46 to 40 frames a second at a settlement, and from 122 to 52 under clouds and an aurora. **Game > Measure the frame rate** shows what each kind costs where you are. These are the times of the quality **Performance**; Balanced and Full are sharper and cost more. **Game > Picture quality** stands on Auto: as fine as your goal of frames allows. If it is still too much, switch off **Volumetric clouds** first, then the sunbeams.
 - Install puts a `d3d11.dll` (a changed 3DMigoto), its settings and the weather's shaders in the game folder. A `d3d11.dll` or `d3dx.ini` that was already there is kept, and Uninstall puts it back.
-- ED-UP and EDHM require the compatibility edition. The standalone installer refuses active ED-UP/EDHM chains. I haven't tested ReShade or other graphics mods with this setup.
+- Both editions support ED-UP (DX11) and EDHM. I haven't tested ReShade or other graphics mods with this setup.
 - An update of Elite can break effects until Cloudwright catches up.
 - Gas giants and the surface scanner view have no weather yet.
 
